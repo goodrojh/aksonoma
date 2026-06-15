@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Аксонома — проектирование инженерных сетей под ключ</title>
+<meta name="description" content="Проектируем все инженерные сети: ОВ, ВК, ЭОМ, слаботочка, пожарная безопасность, газ и наружные сети. Полный комплект документации с гарантией прохождения экспертизы. Бесплатная помощь в составлении ТЗ." />
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Аксонома — на главную">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16 2 L29 9.5 V22.5 L16 30 L3 22.5 V9.5 Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M16 2 V16 M16 16 L29 9.5 M16 16 L3 9.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <circle cx="16" cy="16" r="2.1" fill="currentColor"/>
+      </svg>
+      <span class="brand-text">АКСОНОМА<small>инженерные сети</small></span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#services">Разделы</a>
+      <a href="#offers">Почему мы</a>
+      <a href="#process">Этапы</a>
+      <a href="#cases">Объекты</a>
+    </nav>
+    <div class="header-cta">
+      <a class="phone" href="tel:+74950000000">+7 (495) 000-00-00</a>
+      <a class="btn btn-primary btn-sm" href="#quote">Получить расчёт</a>
+    </div>
+    <button class="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <svg class="hero-net" viewBox="0 0 600 460" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <g class="net-lines">
+      <path class="flow flow-water" d="M40 360 L200 270 L200 150 L360 60" />
+      <path class="flow flow-air"   d="M40 300 L240 184 L420 288 L560 200" />
+      <path class="flow flow-elec"  d="M120 410 L300 306 L300 180 L470 80" />
+      <path class="flow flow-water2" d="M300 306 L460 214 L560 270" />
+    </g>
+    <g class="net-nodes">
+      <circle cx="200" cy="270" r="5"/><circle cx="200" cy="150" r="5"/>
+      <circle cx="300" cy="306" r="5"/><circle cx="300" cy="180" r="5"/>
+      <circle cx="240" cy="184" r="5"/><circle cx="420" cy="288" r="5"/>
+      <circle cx="460" cy="214" r="5"/>
+    </g>
+  </svg>
+
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow"><i></i>Проектирование инженерных сетей · с 2008 года</span>
+      <h1>Инженерные сети, которые проходят экспертизу <span class="hl">с первого раза</span></h1>
+      <p class="lede">Полный комплект проектной и рабочей документации по всем разделам — отопление, вентиляция, водоснабжение, электрика, слаботочка, пожарная безопасность, газ и наружные сети. Ведём проект от технического задания до разрешения на строительство.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#quote">Получить расчёт за 1–3 дня</a>
+        <a class="btn btn-ghost" href="#lead">Бесплатная помощь с ТЗ <span aria-hidden="true">→</span></a>
+      </div>
+      <ul class="hero-trust">
+        <li><strong>18</strong> лет на рынке</li>
+        <li><strong>250+</strong> объектов</li>
+        <li><strong>BIM</strong> / Revit LOD 500</li>
+        <li><strong>Гарантия</strong> экспертизы</li>
+      </ul>
+    </div>
+
+    <div class="hero-media">
+      <div class="device">
+        <div class="device-bar"><span></span><span></span><span></span><em>аксонома · проект ОВ-ВК.rvt</em></div>
+        <video class="device-video" autoplay muted loop playsinline preload="metadata">
+          <source src="assets/video/hero-animation.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="spec spec-a"><span class="mono">SHEET</span> ОВ1·К3</div>
+      <div class="spec spec-b"><span class="dot dot-water"></span>ВК · водоснабжение</div>
+      <div class="spec spec-c"><span class="dot dot-elec"></span>ЭОМ · 0,4 кВ</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CLIENT / LOGO STRIP ===== -->
+<section class="strip" aria-label="Нам доверяют">
+  <div class="wrap strip-inner">
+    <span class="strip-label mono">Проектируем для</span>
+    <ul class="strip-list">
+      <li>Жилые комплексы</li><li>Производства</li><li>Торговые центры</li>
+      <li>Офисы класса А</li><li>Склады и логистика</li><li>Социальные объекты</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== LEAD MAGNET (вводный продукт) ===== -->
+<section class="lead" id="lead">
+  <div class="wrap lead-inner">
+    <div class="lead-copy">
+      <span class="eyebrow eyebrow-accent"><i></i>С чего начать · бесплатно</span>
+      <h2>Не знаете, каким должно быть ТЗ? Составим его вместе</h2>
+      <p>Грамотное техническое задание экономит до <strong>30% бюджета</strong> проекта и недели согласований. Наш главный инженер за один созвон поможет описать задачу, объём работ и требования к разделам — даже если вы ещё не выбрали подрядчика.</p>
+      <ul class="lead-list">
+        <li>Шаблон ТЗ под ваш тип объекта</li>
+        <li>Созвон с ГИП — 30 минут</li>
+        <li>Чек-лист исходных данных</li>
+        <li>Без обязательств и навязывания</li>
+      </ul>
+      <a class="btn btn-accent" href="#quote" data-prefill="Хочу бесплатную помощь в составлении ТЗ">Получить помощь с ТЗ</a>
+    </div>
+    <aside class="lead-card" aria-label="Что вы получите">
+      <div class="lead-card-head"><span class="mono">FREE · TZ-KIT</span><span class="badge">0 ₽</span></div>
+      <div class="lead-doc">
+        <div class="doc-row"><span></span><span></span></div>
+        <div class="doc-row"><span></span><span></span></div>
+        <div class="doc-row short"><span></span></div>
+        <div class="doc-tag mono">ТЗ · черновик</div>
+      </div>
+      <p class="lead-card-note">Готовый документ, с которым можно идти к любому проектировщику — или сразу к нам за расчётом.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="services" id="services">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="eyebrow"><i></i>Разделы проектирования</span>
+      <h2>Все инженерные сети в одном проекте</h2>
+      <p class="sec-sub">Один договор, один ГИП, единая BIM-модель. Разделы не конфликтуют между собой, а коллизии ловим до стройки.</p>
+    </header>
+    <div class="svc-grid">
+      <article class="svc"><span class="svc-code mono">ОВ</span><span class="dot dot-air"></span><h3>Отопление, вентиляция и кондиционирование</h3><p>Тепловые расчёты, аэродинамика, узлы и спецификации оборудования.</p></article>
+      <article class="svc"><span class="svc-code mono">ВК</span><span class="dot dot-water"></span><h3>Водоснабжение и канализация</h3><p>Хозяйственно-питьевые, противопожарные и ливневые системы.</p></article>
+      <article class="svc"><span class="svc-code mono">ЭОМ</span><span class="dot dot-elec"></span><h3>Электроснабжение и освещение</h3><p>0,4 кВ, ВРУ, щиты, кабельные журналы, расчёт нагрузок.</p></article>
+      <article class="svc"><span class="svc-code mono">СС</span><span class="dot dot-data"></span><h3>Слаботочные системы</h3><p>СКС, видеонаблюдение, СКУД, оповещение, диспетчеризация.</p></article>
+      <article class="svc"><span class="svc-code mono">ПБ</span><span class="dot dot-fire"></span><h3>Пожарная безопасность</h3><p>АПС, СОУЭ, автоматическое пожаротушение, дымоудаление.</p></article>
+      <article class="svc"><span class="svc-code mono">ГСВ</span><span class="dot dot-gas"></span><h3>Газоснабжение</h3><p>Внутренние и наружные газопроводы, узлы учёта, ГРПШ.</p></article>
+      <article class="svc"><span class="svc-code mono">НС</span><span class="dot dot-water"></span><h3>Наружные сети</h3><p>Водопровод, канализация, теплосети, электрика и связь на площадке.</p></article>
+      <article class="svc svc-bim"><span class="svc-code mono">BIM</span><h3>BIM-моделирование</h3><p>Единая модель в Revit, LOD 500, проверка коллизий, ведомости из модели.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== OFFERS / WHY US ===== -->
+<section class="offers" id="offers">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="eyebrow"><i></i>Почему выбирают Аксоному</span>
+      <h2>Берём на себя риски, которые обычно остаются у заказчика</h2>
+    </header>
+    <div class="offer-grid">
+      <article class="offer offer-wide">
+        <h3>Фиксированная смета до подписания договора</h3>
+        <p>Считаем стоимость всех разделов за 1–3 дня и фиксируем её в договоре. Цена не растёт по ходу проекта — вы планируете бюджет точно.</p>
+      </article>
+      <article class="offer">
+        <h3>Гарантия прохождения экспертизы</h3>
+        <p>Отрабатываем замечания государственной и негосударственной экспертизы до положительного заключения — без доплат.</p>
+      </article>
+      <article class="offer">
+        <h3>Сопровождение до разрешения</h3>
+        <p>Доводим проект до разрешения на строительство и помогаем с согласованиями в инстанциях.</p>
+      </article>
+      <article class="offer">
+        <h3>BIM с 2018 года</h3>
+        <p>Проектируем в единой модели Revit. Коллизии между разделами видны и устранены ещё до выхода на площадку.</p>
+      </article>
+      <article class="offer offer-accent">
+        <h3>Поэтапная оплата</h3>
+        <p>Платите по факту сдачи этапов, а не авансом за весь объём. Прозрачно и без рисков.</p>
+        <a class="offer-link" href="#quote">Обсудить проект <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VIDEO BAND ===== -->
+<section class="band" aria-label="Как мы проектируем">
+  <video class="band-video" autoplay muted loop playsinline preload="metadata">
+    <source src="assets/video/engineering-networks.mp4" type="video/mp4" />
+  </video>
+  <div class="band-wash" aria-hidden="true"></div>
+  <div class="wrap band-inner">
+    <span class="eyebrow"><i></i>Инженерия как точная наука</span>
+    <h2>От аксонометрической схемы — к реальной сети без переделок</h2>
+    <p>Каждый узел просчитан, каждая спецификация выгружена из модели. Вы получаете документацию, по которой строят, а не «дорабатывают на месте».</p>
+    <a class="btn btn-primary" href="#quote">Запросить расчёт</a>
+  </div>
+</section>
+
+<!-- ===== PROCESS ===== -->
+<section class="process" id="process">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="eyebrow"><i></i>Как идёт работа</span>
+      <h2>Пять этапов — от ТЗ до разрешения</h2>
+    </header>
+    <ol class="steps">
+      <li class="step"><span class="step-no mono">01</span><h3>Техническое задание</h3><p>Помогаем составить ТЗ — бесплатно. Фиксируем задачу, объём и требования к разделам.</p></li>
+      <li class="step"><span class="step-no mono">02</span><h3>Расчёт сметы</h3><p>За 1–3 дня считаем стоимость и сроки, фиксируем цену в договоре.</p></li>
+      <li class="step"><span class="step-no mono">03</span><h3>Проектирование</h3><p>Разрабатываем все разделы в единой BIM-модели, проверяем коллизии.</p></li>
+      <li class="step"><span class="step-no mono">04</span><h3>Экспертиза</h3><p>Подаём документацию и ведём её до положительного заключения.</p></li>
+      <li class="step"><span class="step-no mono">05</span><h3>Разрешение</h3><p>Сопровождаем до разрешения на строительство и авторский надзор.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== CASES ===== -->
+<section class="cases" id="cases">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="eyebrow"><i></i>Объекты</span>
+      <h2>Что мы уже запроектировали</h2>
+    </header>
+    <div class="case-grid">
+      <article class="case case-lg">
+        <div class="case-meta"><span class="mono">2025 · 48 000 м²</span></div>
+        <h3>Жилой комплекс комфорт-класса</h3>
+        <p>Все внутренние и наружные сети, BIM-модель, прохождение госэкспертизы.</p>
+        <ul class="case-tags"><li>ОВ</li><li>ВК</li><li>ЭОМ</li><li>СС</li><li>ПБ</li></ul>
+      </article>
+      <article class="case">
+        <div class="case-meta"><span class="mono">2024 · 12 500 м²</span></div>
+        <h3>Производственно-складской комплекс</h3>
+        <p>Отопление, вентиляция, противопожарный водопровод, газоснабжение.</p>
+        <ul class="case-tags"><li>ОВ</li><li>ВК</li><li>ГСВ</li></ul>
+      </article>
+      <article class="case">
+        <div class="case-meta"><span class="mono">2024 · 9 200 м²</span></div>
+        <h3>Торговый центр</h3>
+        <p>Электроснабжение, слаботочка, пожарная сигнализация и дымоудаление.</p>
+        <ul class="case-tags"><li>ЭОМ</li><li>СС</li><li>ПБ</li></ul>
+      </article>
+      <article class="case">
+        <div class="case-meta"><span class="mono">2023 · 6 800 м²</span></div>
+        <h3>Бизнес-центр класса А</h3>
+        <p>Полный комплект инженерных разделов и наружных сетей под ключ.</p>
+        <ul class="case-tags"><li>ВК</li><li>ОВ</li><li>ЭОМ</li><li>НС</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NUMBERS ===== -->
+<section class="numbers" aria-label="Цифры">
+  <div class="wrap num-grid">
+    <div class="num"><span class="num-val" data-count="18">0</span><span class="num-suf">лет</span><p>проектируем инженерные сети</p></div>
+    <div class="num"><span class="num-val" data-count="250">0</span><span class="num-suf">+</span><p>сданных объектов</p></div>
+    <div class="num"><span class="num-val" data-count="1.2" data-dec="1">0</span><span class="num-suf">млн м²</span><p>запроектировано</p></div>
+    <div class="num"><span class="num-val" data-count="100">0</span><span class="num-suf">+</span><p>инженеров в штате</p></div>
+  </div>
+</section>
+
+<!-- ===== QUOTE FORM ===== -->
+<section class="quote" id="quote">
+  <div class="wrap quote-inner">
+    <div class="quote-copy">
+      <span class="eyebrow eyebrow-accent"><i></i>Старт проекта</span>
+      <h2>Получите расчёт стоимости за 1–3 дня</h2>
+      <p>Оставьте контакты — главный инженер свяжется с вами, поможет с ТЗ и подготовит смету по всем разделам. Бесплатно и без обязательств.</p>
+      <ul class="quote-points">
+        <li>Ответим в течение рабочего дня</li>
+        <li>Зафиксируем цену в договоре</li>
+        <li>Поможем составить ТЗ, если его ещё нет</li>
+      </ul>
+    </div>
+    <form class="quote-form" id="quoteForm" novalidate>
+      <div class="field">
+        <label for="name">Как к вам обращаться</label>
+        <input id="name" name="name" type="text" autocomplete="name" placeholder="Имя" required />
+      </div>
+      <div class="field">
+        <label for="phone">Телефон</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required />
+      </div>
+      <div class="field">
+        <label for="task">Задача</label>
+        <textarea id="task" name="task" rows="3" placeholder="Тип объекта, площадь, нужные разделы — или просто «помогите с ТЗ»"></textarea>
+      </div>
+      <button class="btn btn-accent btn-block" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных.</p>
+      <p class="form-ok" id="formOk" hidden>Спасибо! Заявка принята — мы свяжемся с вами в ближайшее время.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16 2 L29 9.5 V22.5 L16 30 L3 22.5 V9.5 Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+          <path d="M16 2 V16 M16 16 L29 9.5 M16 16 L3 9.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+          <circle cx="16" cy="16" r="2.1" fill="currentColor"/>
+        </svg>
+        <span class="brand-text">АКСОНОМА<small>инженерные сети</small></span>
+      </a>
+      <p>Проектирование всех инженерных сетей под ключ. От технического задания до разрешения на строительство.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Разделы</h4>
+      <a href="#services">ОВ · ВК · ЭОМ</a>
+      <a href="#services">Слаботочка · ПБ</a>
+      <a href="#services">Газ · Наружные сети</a>
+      <a href="#services">BIM / Revit</a>
+    </div>
+    <div class="footer-col">
+      <h4>Компания</h4>
+      <a href="#offers">Почему мы</a>
+      <a href="#process">Этапы работы</a>
+      <a href="#cases">Объекты</a>
+      <a href="#lead">Помощь с ТЗ</a>
+    </div>
+    <div class="footer-col footer-contacts">
+      <h4>Контакты</h4>
+      <a class="phone" href="tel:+74950000000">+7 (495) 000-00-00</a>
+      <a href="mailto:hello@aksonoma.ru">hello@aksonoma.ru</a>
+      <a class="btn btn-primary btn-sm" href="#quote">Получить расчёт</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2008–2026 Аксонома. Проектирование инженерных сетей.</span>
+    <span class="mono">made with precision</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
