@@ -96,11 +96,11 @@ h3{font-size:1.18rem;font-weight:600}
 }
 .site-header.scrolled{border-color:var(--line);background:rgba(246,248,252,.92)}
 .header-inner{display:flex;align-items:center;gap:24px;height:74px}
-.brand{display:inline-flex;align-items:center;gap:13px;color:var(--ink)}
-.brand-logo{height:46px;width:auto;border-radius:9px;flex:none;box-shadow:var(--shadow-sm)}
-.brand-tagline{display:flex;flex-direction:column;gap:2px;padding-left:13px;border-left:1px solid var(--line-2);
-  font-family:"Clash Display",sans-serif;font-weight:600;font-size:.84rem;line-height:1.12;letter-spacing:.01em;color:var(--ink)}
-.brand-tagline small{font-family:"JetBrains Mono",monospace;font-size:.68rem;font-weight:400;letter-spacing:.03em;color:var(--ink-3)}
+.brand{display:inline-flex;align-items:center;gap:11px;color:var(--ink)}
+.brand-mark-img{height:40px;width:auto;flex:none}
+.brand-name{display:flex;flex-direction:column;gap:3px;
+  font-family:"Clash Display",sans-serif;font-weight:600;font-size:1.14rem;letter-spacing:.01em;line-height:1;color:var(--ink)}
+.brand-name small{font-family:"JetBrains Mono",monospace;font-size:.58rem;font-weight:400;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
 .nav{display:flex;gap:28px;margin-left:14px}
 .nav a{font-size:.96rem;font-weight:500;color:var(--ink-2);position:relative;padding:4px 0}
 .nav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--blue);transition:width .25s var(--ease)}
@@ -340,7 +340,9 @@ h3{font-size:1.18rem;font-weight:600}
 .site-footer{background:var(--ink);color:#C2D0E8;padding:clamp(50px,6vw,80px) 0 28px}
 .footer-inner{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.1fr;gap:36px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.1)}
 .site-footer .brand{color:#fff;margin-bottom:18px}
-.site-footer .brand-logo{height:54px;border-radius:10px;box-shadow:none}
+.site-footer .brand-mark-img{height:46px}
+.site-footer .brand-name{color:#fff}
+.site-footer .brand-name small{color:#6E84A6}
 .footer-brand p{font-size:.95rem;color:#90A4C4;max-width:30ch}
 .footer-col h4{color:#fff;font-family:"Clash Display",sans-serif;font-size:1rem;margin-bottom:16px}
 .footer-col a{display:block;color:#A8BAD6;font-size:.94rem;padding:5px 0;transition:color .2s}
@@ -390,7 +392,9 @@ h3{font-size:1.18rem;font-weight:600}
   .offer-wide,.case-lg{grid-column:auto}
   .steps,.num-grid{grid-template-columns:1fr}
   .hero-actions .btn{flex:1}
-  .brand-tagline{display:none}
+  .brand-name{font-size:1rem}
+  .brand-name small{display:none}
+  .brand-mark-img{height:34px}
   .footer-inner{grid-template-columns:1fr;gap:28px}
   .spec-b{left:-8px}.spec-a{left:-4px}
 }
